@@ -1,0 +1,6 @@
+## PROYECTO INTEGRADOR FULL STACK
+####  GRUPO 38
+
+• **10 de septiembre 2022** → Se realizó la primer reunión grupal dónde se plantearon 9 ideas de proyectos. Al finalizar la reunión, se decidió por 2 ideas: una página de turnos autogestionables y una página de seguros. Ambas ideas fueron enviadas a los profesores para última decisión.  
+• **17 de septiembre 2022** → Se recibió la respuesta de los profesores. El grupo fue asignado como n°38 y se ha elegido la idea de la página de turnos autogestionables.  
+• **23 de septiembre 2022** → Se realizó una reunión para establecer los siguientes pasos a seguir para la realización del Sprint 0. Se eligió a un integrante para el rol de Product Owner.   
