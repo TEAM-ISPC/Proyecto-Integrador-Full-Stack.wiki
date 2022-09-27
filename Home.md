@@ -4,3 +4,5 @@
 • **10 de septiembre 2022** → Se realizó la primer reunión grupal dónde se plantearon 9 ideas de proyectos. Al finalizar la reunión, se decidió por 2 ideas: una página de turnos autogestionables y una página de seguros. Ambas ideas fueron enviadas a los profesores para última decisión.  
 • **17 de septiembre 2022** → Se recibió la respuesta de los profesores. El grupo fue asignado como n°38 y se ha elegido la idea de la página de turnos autogestionables.  
 • **23 de septiembre 2022** → Se realizó una reunión para establecer los siguientes pasos a seguir para la realización del Sprint 0. Se eligió a un integrante para el rol de Product Owner.   
+• **26 de septiembre 2022** → Se realizó debate acerca de del alcance de turnos y sobre algunas propuestas de diseño de la app.
+• **27 de septiembre 2022** → Se establece el uso de los milestones y las issues y se establece la correspondencia de estos con las historias de usuario y los tiempos 
