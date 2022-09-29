@@ -6,5 +6,4 @@
 • **23 de septiembre 2022** → Se realizó una reunión vía Meet para establecer los siguientes pasos a seguir para la realización del Sprint 0. Se eligió a un integrante para el rol de Product Owner.   
 • **26 de septiembre 2022** → Se realizó debate por WhatsApp acerca del alcance de turnos y sobre algunas propuestas de diseño de la app.  
 • **27 de septiembre 2022** → Se realizó una reunión grupal vía Meet dónde se establecieron el uso de los milestones y las issues y se establecieron la correspondencia de éstos con las historias de usuario y los tiempos 
-
 • **28 de septiembre 2022** → la reunión realizada vía meet trató sobre el uso del tablero kanvan para el detallado de las US. Se asignó la tarea de escribirlas de cada participante del grupo y se ultimaron los detalles del mapa del sitio solicitado.
