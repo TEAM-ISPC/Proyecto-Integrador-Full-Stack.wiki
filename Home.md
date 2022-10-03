@@ -7,4 +7,5 @@
 • **26 de septiembre 2022** → Se realizó debate por WhatsApp acerca del alcance de turnos y sobre algunas propuestas de diseño de la app.  
 • **27 de septiembre 2022** → Se realizó una reunión grupal vía Meet dónde se establecieron el uso de los milestones y las issues y se establecieron la correspondencia de éstos con las historias de usuario y los tiempos.  
 • **28 de septiembre 2022** → la reunión realizada vía Meet trató sobre el uso del tablero kanban para el detallado de las US. Se asignó la tarea de escribirlas a cada participante del grupo y se ultimaron los detalles del mapa del sitio solicitado. A partir de la fecha, se comenzarán a subir dichas US (con sus respectivas Task) a GitHub.  
-• **29 de septiembre 2022** → se decidió el nombre de la página a través de WhatsApp. Por votación general se decidió por el nombre TurNow Online!
+• **29 de septiembre 2022** → se decidió el nombre de la página a través de WhatsApp. Por votación general se decidió por el nombre TurNow Online!  
+• **2 de octubre 2022** → se subió al repositorio del proyecto la documentación IEEE y el mapa de sitio.
