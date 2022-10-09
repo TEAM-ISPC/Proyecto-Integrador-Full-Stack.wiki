@@ -9,4 +9,5 @@
 • **28 de septiembre 2022** → La reunión realizada vía Meet trató sobre el uso del tablero kanban para el detallado de las US. Se asignó la tarea de escribirlas a cada participante del grupo y se ultimaron los detalles del mapa del sitio solicitado. A partir de la fecha, se comenzarán a subir dichas US (con sus respectivas Task) a GitHub.  
 • **29 de septiembre 2022** → Se decidió el nombre de la página a través de WhatsApp. Por votación general se decidió por el nombre TurNow Online!  
 • **2 de octubre 2022** → Se subió al repositorio del proyecto la documentación IEEE y el mapa de sitio.  
-• **4 de octubre 2022** → Se llevó a cabo una reunión grupal vía Meet dónde se habló los temas a tratar para el SPRINT 1. Se llegó al acuerdo de crear 2 grupos para tratar diferentes trabajos que se deben realizar: grupo para la bbdd y grupo para la navegabilidad. 
+• **4 de octubre 2022** → Se llevó a cabo una reunión grupal vía Meet dónde se habló los temas a tratar para el SPRINT 1. Se llegó al acuerdo de crear 2 grupos para tratar diferentes trabajos que se deben realizar: grupo para la bbdd y grupo para la navegabilidad.  
+• **8 de octubre 2022** → El grupo de navegabilidad tuvo debates vía WhatsApp, se presentaron mapas de navegabilidad y diversos sketches.
