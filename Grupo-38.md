@@ -1,0 +1,3 @@
+• 10 de septiembre 2022 → Se realizó la primer reunión grupal vía Meet dónde se plantearon 9 ideas de proyectos. Al finalizar la reunión, se decidió por 2 ideas: una página de turnos autogestionables y una página de seguros. Ambas ideas fueron enviadas a los profesores para última decisión.  
+• 17 de septiembre 2022 → Se recibió la respuesta de los profesores. El grupo fue asignado como n° 38 y se ha autorizado la idea de la página de turnos autogestionables.
+• 23 de septiembre 2022 → 
