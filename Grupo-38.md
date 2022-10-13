@@ -1,3 +1,11 @@
-• 10 de septiembre 2022 → Se realizó la primer reunión grupal vía Meet dónde se plantearon 9 ideas de proyectos. Al finalizar la reunión, se decidió por 2 ideas: una página de turnos autogestionables y una página de seguros. Ambas ideas fueron enviadas a los profesores para última decisión.  
-• 17 de septiembre 2022 → Se recibió la respuesta de los profesores. El grupo fue asignado como n° 38 y se ha autorizado la idea de la página de turnos autogestionables.
-• 23 de septiembre 2022 → 
+• 10 de septiembre 2022 → Se realizó la primer reunión grupal vía Meet _(daily)_ dónde se plantearon 9 ideas de proyectos. Al finalizar la reunión, se decidió por 2 ideas: una página de turnos autogestionables y una página de seguros. Ambas ideas fueron enviadas a los profesores para última decisión.   
+• 17 de septiembre 2022 → Se recibió la respuesta de los profesores. El grupo fue asignado como n° 38 y se ha autorizado la idea de la página de turnos autogestionables.  
+• 23 de septiembre 2022 → Se realizó una reunión vía Meet _(daily)_ para establecer los siguientes pasos a seguir para la realización del Sprint 0. Se eligió a un integrante para el rol de Product Owner.   
+• 26 de septiembre 2022 → Se realizó debate por WhatsApp _(daily)_ acerca del alcance de turnos y sobre algunas propuestas de diseño de la app.  
+• 27 de septiembre 2022 → Se realizó una reunión grupal vía Meeet _(daily)_ dónde se establecieron el uso de los milestones y las issues, y se fijó la correspondencia de éstos con las historias de usuario y los tiempos.   
+• 29 de septiembre 2022 → Se decidió el nombre de la página a través de WhatsApp _(daily)_. Por votación general se decidió por el nombre de TurNow Online!  
+• 02 de octubre 2022 → Se subió al repositorio del proyecto la documentación IEEE y el mapa de sitio.  
+• 04 de octubre 2022 → Se llevó a cabo una reunión grupal vía Meet _(daily)_ dónde se habló los temas a tratar para el **SRINT 1**. Se llegó al acuerdo de crear 2 grupos para tratar diferentes trabajos que se deben realizar: grupo para la bbdd y grupo para la navegabilidad.   
+• 08 de octubre 2022 → El grupo de navegabilidad tuvo debates vía Whatsapp _(daily)_: Se compartieron mapas de navegabilidad y diversos sketches.  
+• 11 de octubre 2022 → El grupo de bbdd realizó una reunión vía Meet _(daily)_ para cotejar tablas.  
+• 12 de octubre 2022 → Se realizó una reunión grupal vía Meet _(review)_ dónde ambos grupos presentaron avances en sus actividades. Posteriormente, se realizó nuevamente una reunión vía Meet _(retrospective)_ luego de recibir la review del tutor a cargo.
