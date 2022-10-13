@@ -1,1 +1,0 @@
-se realizo una reunión grupal repasando los avances sobre el sprint 1 de los participantes. 
