@@ -6,6 +6,7 @@
 • 29 de septiembre 2022 → Se decidió el nombre de la página a través de WhatsApp _(daily)_. Por votación general se decidió por el nombre de TurNow Online!  
 • 02 de octubre 2022 → Se subió al repositorio del proyecto la documentación IEEE y el mapa de sitio.  
 • 04 de octubre 2022 → Se llevó a cabo una reunión grupal vía Meet _(daily)_ dónde se habló los temas a tratar para el **SRINT 1**. Se llegó al acuerdo de crear 2 grupos para tratar diferentes trabajos que se deben realizar: grupo para la bbdd y grupo para la navegabilidad.   
-• 08 de octubre 2022 → El grupo de navegabilidad tuvo debates vía Whatsapp _(daily)_: Se compartieron mapas de navegabilidad y diversos sketches.  
+• 08 de octubre 2022 → El grupo de navegabilidad tuvo debates vía Whatsapp _(daily)_: Se compartieron mapas de navegabilidad y diversos sketchs.  
 • 11 de octubre 2022 → El grupo de bbdd realizó una reunión vía Meet _(daily)_ para cotejar tablas.  
-• 12 de octubre 2022 → Se realizó una reunión grupal vía Meet _(review)_ dónde ambos grupos presentaron avances en sus actividades. Posteriormente, se realizó nuevamente una reunión vía Meet _(retrospective)_ luego de recibir la review del tutor a cargo.
+• 12 de octubre 2022 → 12 de octubre 2022 → Se realizó una reunión grupal vía Meet _(review)_ dónde ambos grupos presentaron avances en sus actividades. Posteriormente, se realizó nuevamente una reunión vía Meet _(retrospective)_ luego de recibir la review del tutor a cargo.  
+• 14 de octubre 2022 → se realizó una reunión vía meet_(daily)_ donde el grupo que se ocupa del back presento las inquietudes sobre lo que debía hacer,el  grupo  de front definió las páginas a realizar en estructura html,css y boostrap.El grupo de back organizó reunión para el día siguiente.
