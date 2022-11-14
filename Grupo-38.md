@@ -15,3 +15,7 @@
 • 30 de octubre 2022 → se realizó una reunión vía meet _(daily)_ donde los integrantes del proyecto debatieron sobre lo realizado hasta el momento del sprint 2,un alumno presentó página realizada utilizando js.  
 • 1 de noviembre 2022 → se realizó una reunión vía meet _(daily)_ donde los integrantes del grupo que se ocupa del frontend realizo la asignación de las tareas a llevar a cabo para el sprint 2. Además un alumno realizó la instalación de wordpress en hosting remoto,creo usuarios para la creación de la página institucional del proyecto.  
 • 10 de noviembre 2022 → se realizó una reunión vía meet _(daily)_ con todos los miembros del equipo donde se definió la hora de la reunión para grabar el video para el cierre de sprint2.Así también como se detallarán las tareas realizadas durante todo el proyecto hasta el momento.
+
+
+### LINK VIDEO PRESENTACIÓN:
+https://www.youtube.com/watch?v=d8aP9fcMcgM
