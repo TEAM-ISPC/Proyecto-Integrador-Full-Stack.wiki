@@ -22,7 +22,6 @@ https://www.youtube.com/watch?v=d8aP9fcMcgM
 
 ### LINK WORDPRESS:
 https://turnow.diegoarroyofv.com/
-(usuario para profesores "admin" contraseña "1234")  
 
 ### LINK GITHUB PAGE:
 https://team-ispc.github.io/Proyecto-Integrador-Full-Stack/
